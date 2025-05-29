@@ -34,7 +34,7 @@ I'm an **Informatics Engineering student** at Prima University of Indonesia with
 
 ## 📚 Education & Learning Path
 
-- 🎓 **Bachelor of Informatics Engineering** - Prima University of Indonesia (Current)
+- 🎓 **Bachelor of Informatics Engineering** - Prima Indonesia University (Current)
 
 ## 📈 GitHub Statistics
 
