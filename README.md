@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=F77DF0&center=true&vCenter=true&width=450&height=80&lines=Hi%2C+I'm+Baren+%F0%9F%91%8B)](https://git.io/typing-svg)
 
-**AI & Machine Learning Engineer | Mobile Developer**
+**iOS Developer |Machine Learning Engineer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/barenbarunaharahap)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:barenbarunaharahap@gmail.com)
