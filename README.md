@@ -14,9 +14,13 @@
 
 ## About Me
 
-I recently graduated in Informatics Engineering from Universitas Prima Indonesia, where I spent most of my time exploring how machines learn and make decisions. I've built predictive models, trained neural networks, and experimented with generative AI. Now I'm taking that curiosity into a new direction: mobile development. I'm learning to build native iOS apps with Swift and cross-platform apps with Flutter, because I believe the best AI systems are the ones people can actually use in their hands.
+Hi, I'm Baren, an Informatics Engineering graduate and Apple Developer Academy alumnus based in Indonesia.
 
-I like solving problems that feel a bit too hard at first. If you're working on something interesting in AI or mobile, I'd love to hear about it.
+I build native iOS applications with Swift and SwiftUI, with a particular interest in bringing machine learning models onto Apple devices.
+
+My recent projects include an iPad application for identifying potential landfill fire risks, an on-device skin tracking application, and a nutrition tracker that I helped lead through development and testing.
+
+I'm currently open to remote iOS development, computer vision, and applied machine learning opportunities.
 
 ---
 
